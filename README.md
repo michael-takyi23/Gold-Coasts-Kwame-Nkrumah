@@ -23,7 +23,53 @@ The goal of the site is to provide a reliable source of information pertaining t
 
 **All users want to be able to access and comfortably view the website on mobile devices**
 
-## Features
+## 2026 redesign
+
+The site was redesigned in 2026. The palette, type and layout now come from the subject itself.
+
+![Redesigned home page on desktop](assets/images/redesign-desktop.png)
+
+### Design system
+
+- **Colour from the flag.** Ghana's red, gold and green, with black for the star. Green carries the hero and the footer. Gold is kept for the independence band and focus rings. Red only marks the current page and the stripe at the top of the header.
+- **Type.** [Archivo](https://fonts.google.com/specimen/Archivo) for headings and years. Its width axis is pushed wide (up to 125%) so dates read like poster type. [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) is used for the reading text, set at about 64 characters a line.
+- **One bold moment.** His life is told as a timeline keyed by year, from 1909 to 1972. It breaks at 1957 into a full-width gold band with the black star, the date of independence and his midnight speech. Everything else stays quiet.
+
+### Features
+
+1. **Home** (`index.html`)
+   - A hero with the portrait artwork, his dates and two clear actions: read his life story, or browse the gallery.
+   - A timeline of his life, from his birth in Nkroful to the CPP's election win in 1951.
+   - The 6 March 1957 independence band.
+   - His presidency, the 1966 coup, exile in Guinea and his death in 1972.
+   - A short section on his legacy.
+2. **Gallery** (`gallery.html`)
+   - 15 photographs, roughly in order, each with a visible caption.
+   - Select a photo to open it in a full-screen viewer. Move between photos with Previous and Next or the arrow keys; close with Esc or Close. Without JavaScript, each photo simply links to the full-size image.
+3. **Navigation**
+   - A sticky header. On small screens it collapses into a **Menu** button (the hamburger menu planned in the original version).
+4. **Footer**
+   - Sources for further reading and watching, and credits.
+
+### Accessibility and performance
+
+- A skip link, visible keyboard focus, real headings and landmarks, and `aria-current` on the active page.
+- Text colours meet WCAG AA contrast. Motion is switched off for people who prefer reduced motion.
+- Images are served as resized WebP files (`assets/images/web/`), with a small and a large size, and lazy-loaded below the fold. The original image files are kept.
+- Font Awesome was removed. The only icon, the black star, is an inline SVG.
+
+### Content corrections
+
+- The photo once captioned "Samia" shows his wife **Fathia**. Samia is their daughter.
+- Spelling fixes: Kennedy, receiving, portrait, Independence.
+- The 1966 coup was carried out by a military government, the National Liberation Council, not by a party.
+- The account of 1949–1952 now says what happened: he was jailed during Positive Action, and the CPP won the 1951 election while he was in prison.
+- Claims about foreign involvement in the coup are now worded as what historians believe.
+
+<details>
+<summary>Original 2023 version</summary>
+
+## Features (2023)
 
 The website is structured into various sections, each focusing on a different aspect of Kwame Nkrumah's life:
 
@@ -70,6 +116,8 @@ Here is the wireframe for my project:
 
 - In the future I want to implement the hamburger drop down menu for smaller devices to enable easy accessibility to save enough space on screens.
 
+</details>
+
 ## Testing
 
 The website has been tested on various devices ( desktop, tablet, and mobile ) to ensure compatibility and responsiveness. HTML and CSS code has been validated using the W3C Markup Validation Service to avoid any syntax or structural issues.
@@ -107,11 +155,11 @@ Information for the content of the page was sourced from the following websites 
 - [Wikipedia](https://en.wikipedia.org/wiki/Kwame_Nkrumah#Ghanaian_independence)
 - [Britannica](https://www.britannica.com/biography/Kwame-Nkrumah)
 - [Youtube Documentary](https://youtu.be/TMY0iTcspNA)
-- The icons used on the site were sourced from [Font Awesome](https://fontawesome.com/).
+- Fonts: Archivo and Source Serif 4 from [Google Fonts](https://fonts.google.com/).
 
 - The code I used for the header and the early life sections and the hero outer and cover text was sourced from CI Love Running project.
 
 ### Media
 
 - The hero image was sourced from [https://annenberg.usc.edu/news/spotlight/they-dont-tell-us-about-nkrumah](https://annenberg.usc.edu/news/spotlight/they-dont-tell-us-about-nkrumah)
-- images for the gallery was sources from [Wikipedia](https://en.wikipedia.org/wiki/Kwame_Nkrumah#Ghanaian_independence)
+- Images for the gallery were sourced from [Wikipedia](https://en.wikipedia.org/wiki/Kwame_Nkrumah#Ghanaian_independence)

@@ -57,9 +57,11 @@ A long-form history page that places Nkrumah's life in its wider context: **Befo
 
 - **Nine chapters:** Africa before partition (Akan states, Dagbon, Mamprugu, Gonja, the Ewe); the Berlin Conference and General Act; Germany's four African colonies; German Togoland and its link to Ghana; the Herero and Nama genocide; the Maji Maji war; Leopold's Congo; the 1956 British Togoland plebiscite and the road to 1957; and legacy and responsibility.
 - **Evidence labels.** Claims are marked as *Established fact*, *Estimate* or *Interpretation*. Death tolls are given as ranges, with who made them.
+- **Archive photographs with full credits:** the 1884 Berlin Conference engraving (hero), Asantehene Prempeh I in exile in the Seychelles, Samuel Maharero, Hendrik Witbooi, and Songea Mbano from the Maji Maji Memorial Museum. Each caption names the photographer or source and licence, and an image-credits list closes the page.
+- **African voices and memory:** Ajayi's view of colonialism as an "episode", Dagbon's memory of the Battle of Adibo, Herero Day at Okahandja, Ebrahim Hussein's play *Kinjeketile*, the 1948 Christiansborg crossroads shooting and Ghana's 2023 Accra Reparations Conference.
 - **Two maps**, drawn as inline SVG from public-domain Natural Earth data: Germany's African colonies, and the division of Togoland with the Ewe homeland. Historical boundaries are approximate and labelled as such. To rebuild them, see `tools/maps.mjs`.
 - **A colour-coded timeline** from 1884 to 2021, a sticky "On this page" contents list that marks the chapter being read, and a references section of more than 30 linked sources (bpb, the Federal Foreign Office, UN archives, UNESCO and others) plus books.
-- **Design.** It reuses the site's flag palette, type, buttons and timeline. Its styles sit in a separate block at the end of `assets/css/style.css`, and its small script is in `assets/js/site.js`. Without JavaScript, all content is still shown; with reduced motion, the reveal animations are off.
+- **Design.** It uses the site's own green hero, flag palette, type, buttons, timeline and footer. Its styles sit in a separate block at the end of `assets/css/style.css`, and its small script is in `assets/js/site.js`. Without JavaScript, all content is still shown; with reduced motion, the reveal animations are off.
 
 ### Accessibility and performance
 

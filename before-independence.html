@@ -7,7 +7,7 @@
     <meta name="description" content="The Berlin Conference, German colonial rule, the Herero and Nama genocide, the Maji Maji war, Leopold's Congo, the division of Togoland and the road to Ghana's independence in 1957.">
     <meta property="og:title" content="Before Independence: Africa, Colonialism and the Making of Modern Ghana">
     <meta property="og:description" content="The colonial forces, African resistance and historical events that shaped Ghana and the wider continent, 1884–1960.">
-    <meta property="og:image" content="assets/images/web/independence-arch.webp">
+    <meta property="og:image" content="assets/images/web/berlin-conference.webp">
     <meta name="theme-color" content="#006b3f">
     <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 
@@ -15,6 +15,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preload" as="image" href="assets/images/web/berlin-conference.webp" imagesrcset="assets/images/web/berlin-conference-sm.webp 720w, assets/images/web/berlin-conference.webp 1240w" imagesizes="(max-width: 960px) 100vw, 55vw">
     <script src="assets/js/site.js" defer></script>
 </head>
 <body class="history-page">
@@ -50,30 +51,32 @@
 
     <main id="main">
         <!-- ===================== Hero ===================== -->
-        <section class="h-hero" aria-labelledby="h-hero-title">
-            <div class="h-hero__inner">
+        <section class="hero h-hero" aria-labelledby="h-hero-title">
+            <div class="hero__text">
                 <p class="h-hero__kicker">Before independence</p>
-                <h1 id="h-hero-title">Africa, Colonialism <span>&amp;</span> the Making of Modern Ghana</h1>
-                <p class="h-hero__dates"><time datetime="1884">1884</time>–<time datetime="1960">1960</time></p>
-                <p class="h-hero__intro">
-                    The colonial forces, African resistance, European expansion and events that
-                    shaped Ghana and the wider continent, from the Berlin Conference to the
-                    independence of Ghana and Togo.
+                <h1 id="h-hero-title">Africa, Colonialism &amp; the Making of Modern Ghana</h1>
+                <p class="hero__dates"><time datetime="1884">1884</time>–<time datetime="1960">1960</time></p>
+                <p class="hero__intro">
+                    Understanding the colonial forces, African resistance, European expansion and
+                    historical events that shaped Ghana and the wider African continent.
                 </p>
                 <div class="hero__actions">
                     <a class="button button--solid" href="#before">Begin reading</a>
-                    <a class="button button--outline button--light" href="#timeline">Jump to the timeline</a>
+                    <a class="button button--outline" href="#timeline">Jump to the timeline</a>
                 </div>
             </div>
-            <div class="h-hero__era" aria-hidden="true">
-                <span>1884 Berlin</span>
-                <span>1904 Namibia</span>
-                <span>1905 Tanzania</span>
-                <span>1914 Togoland</span>
-                <span>1956 Plebiscite</span>
-                <span>1957 Ghana</span>
-                <span>1960 Togo</span>
-            </div>
+            <figure class="hero__image h-hero__image">
+                <img src="assets/images/web/berlin-conference.webp"
+                     srcset="assets/images/web/berlin-conference-sm.webp 720w, assets/images/web/berlin-conference.webp 1240w"
+                     sizes="(max-width: 960px) 100vw, 55vw"
+                     width="1240" height="953"
+                     alt="Engraving of the Berlin Conference: European diplomats in frock coats sit around a long table, with Bismarck, in uniform, seated right of centre, beneath a large wall map of Africa">
+                <figcaption>
+                    The Berlin Conference, 1884, with Bismarck seated right of centre. Engraving by
+                    Adalbert von Rößler for <cite lang="de">Über Land und Meer</cite>.
+                    <a href="https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg" rel="noopener">Public domain, via Wikimedia Commons</a>.
+                </figcaption>
+            </figure>
         </section>
 
         <div class="h-layout">
@@ -191,7 +194,8 @@
                         Europeans had been on this coast since the Portuguese built Elmina castle in
                         1482. For more than three centuries, forts and castles along the Gold Coast
                         served the transatlantic slave trade, which tore millions of people from West
-                        Africa. But until the late nineteenth century Europeans held little more than
+                        Africa. African rulers and merchants took part in that trade too, and it
+                        reshaped politics and warfare across the region. But until the late nineteenth century Europeans held little more than
                         coastal footholds. Britain declared the coastal Gold Coast Colony in 1874,
                         fought a series of wars against Asante, exiled the Asantehene Prempeh I in
                         1896, and fought Asante again in 1900, when the Queen Mother
@@ -199,15 +203,38 @@
                         Asante and the Northern Territories were annexed in 1901–1902.
                     </p>
 
-                    <figure class="pull">
-                        <p>In most of Africa, colonial rule lasted about seventy years, within a single human lifetime. African history spans thousands of years.</p>
+                    <figure class="photo">
+                        <img src="assets/images/web/prempeh-seychelles-sm.webp"
+                             srcset="assets/images/web/prempeh-seychelles-sm.webp 640w, assets/images/web/prempeh-seychelles.webp 1200w"
+                             sizes="(max-width: 60rem) 100vw, 46rem"
+                             width="640" height="406" loading="lazy"
+                             alt="Sepia postcard of Asantehene Prempeh I seated among his family, chiefs and attendants in kente and robes, with European officials in white uniforms and helmets standing among them">
+                        <figcaption>
+                            Asantehene Prempeh I with members of his court, held as
+                            political prisoners on Mahé in the Seychelles, around 1900. Britain held
+                            him in exile until 1924.
+                            <span class="credit">Postcard by Ohashi, photographer, Seychelles.
+                            <a href="https://commons.wikimedia.org/wiki/File:King_Prempeh_of_Ashanti_and_followers_(Political_Prisoners)_Mah%C3%A9,_Seychelles.jpeg" rel="noopener">Public domain, via Wikimedia Commons</a>.</span>
+                        </figcaption>
                     </figure>
+
+                    <aside class="callout">
+                        <p class="callout__label">An African historian's view</p>
+                        <p>
+                            The Nigerian historian <strong>J. F. Ade Ajayi</strong> argued in 1969 that
+                            colonialism should be understood as an <em>episode</em> in Africa's long
+                            history, not as its beginning or its end. African institutions, languages
+                            and beliefs continued through colonial rule and outlasted it. Other
+                            scholars, such as Peter Ekeh, replied that its effects were deep enough to
+                            mark an epoch. That debate runs through this whole page.
+                        </p>
+                    </aside>
                 </section>
 
                 <!-- ===================== B. Berlin ===================== -->
                 <section class="chapter" id="berlin" aria-labelledby="berlin-title">
                     <p class="chapter__num">02</p>
-                    <h2 id="berlin-title">The Berlin Conference, 1884–1885</h2>
+                    <h2 id="berlin-title">The Berlin Conference, <span class="nowrap">1884–1885</span></h2>
                     <p class="chapter__lede">
                         From 15 November 1884 to 26 February 1885, fourteen states met in Berlin
                         to agree rules for European claims in Africa. No African state was invited.
@@ -304,8 +331,8 @@
                     <p>
                         On the margins of the conference, the powers also signed bilateral
                         agreements recognising Leopold's International Association of the Congo as a
-                        sovereign body. This is how a European king came to own a territory larger
-                        than western Europe (see <a href="#congo">section 7</a>).
+                        sovereign body. This is how a European king came to rule, as his own possession, a territory
+                        about seventy-six times the size of Belgium (see <a href="#congo">section 7</a>).
                     </p>
                 </section>
 
@@ -339,7 +366,7 @@
 <g class="map__label"><line x1="152.8" y1="272.5" x2="112.8" y2="332.5"/><circle cx="152.8" cy="272.5" r="3"/><text x="112.8" y="332.5" text-anchor="middle"><tspan x="112.8" dy="0.35em">Gold Coast</tspan><tspan x="112.8" dy="1.15em" class="map__sub">British</tspan></text></g>
 <g class="map__label"><line x1="264.2" y1="288.5" x2="324.2" y2="248.5"/><circle cx="264.2" cy="288.5" r="3"/><text x="324.2" y="248.5" text-anchor="start"><tspan x="324.2" dy="0.35em">Kamerun</tspan><tspan x="324.2" dy="1.15em" class="map__sub">1884–1916</tspan></text></g>
 <g class="map__label"><line x1="304.0" y1="511.9" x2="234.0" y2="551.9"/><circle cx="304.0" cy="511.9" r="3"/><text x="234.0" y="551.9" text-anchor="end"><tspan x="234.0" dy="0.35em">German South-</tspan><tspan x="234.0" dy="1.15em" class="map__sub">West Africa</tspan><tspan x="234.0" dy="1.15em" class="map__sub">1884–1915</tspan></text></g>
-<g class="map__label"><line x1="443.2" y1="380.2" x2="461.2" y2="450.2"/><circle cx="443.2" cy="380.2" r="3"/><text x="461.2" y="450.2" text-anchor="start"><tspan x="461.2" dy="0.35em">German East</tspan><tspan x="461.2" dy="1.15em" class="map__sub">Africa</tspan><tspan x="461.2" dy="1.15em" class="map__sub">1885–1919</tspan></text></g>
+<g class="map__label"><line x1="443.2" y1="380.2" x2="461.2" y2="450.2"/><circle cx="443.2" cy="380.2" r="3"/><text x="461.2" y="450.2" text-anchor="start"><tspan x="461.2" dy="0.35em">German East</tspan><tspan x="461.2" dy="1.15em" class="map__sub">Africa</tspan><tspan x="461.2" dy="1.15em" class="map__sub">1885–1918</tspan></text></g>
 </svg>
                         <figcaption>
                             Germany's four principal African colonies, shaded on today's borders.
@@ -383,7 +410,7 @@
                         </article>
                         <article class="colony">
                             <h3>German East Africa</h3>
-                            <p class="colony__meta">1885–1919 · today mainland Tanzania, Rwanda and Burundi</p>
+                            <p class="colony__meta">1885–1918 · today mainland Tanzania, Rwanda and Burundi</p>
                             <p>
                                 Acquired through Carl Peters's company. It met fierce resistance: the
                                 coastal uprising led by Abushiri (1888–1889), and the Hehe under
@@ -393,8 +420,10 @@
                         </article>
                     </div>
                     <p class="small">
-                        Germany also ruled colonies in the Pacific and the port of Qingdao in China.
-                        It lost all of them during and after the First World War.
+                        End dates mark when Germany lost control of each colony in the First World
+                        War; in East Africa, German forces fought on until November 1918. Germany
+                        formally gave up all its colonies, including those in the Pacific and the
+                        port of Qingdao in China, in the Treaty of Versailles (1919).
                     </p>
                 </section>
 
@@ -403,13 +432,13 @@
                     <p class="chapter__num">04</p>
                     <h2 id="togoland-title">German Togoland and its connection to Ghana</h2>
                     <p class="chapter__lede">
-                        The eastern part of today's Ghana, including the Volta Region and Oti
-                        Region and parts of the Northern regions, was not part of the British Gold
-                        Coast. It was German, then British-administered Togoland, and it joined
-                        Ghana by vote in 1956.
+                        A long strip of today's eastern Ghana, including most of the Volta and Oti
+                        regions and the eastern parts of the Northern and North East regions, was
+                        never part of the British Gold Coast. It was German, then British-administered
+                        Togoland, and it joined Ghana by vote in 1956.
                     </p>
 
-                    <h3>A protectorate on the Slave Coast, 1884</h3>
+                    <h3>A protectorate on the coast, 1884</h3>
                     <p>
                         <strong>Gustav Nachtigal</strong>, a German doctor famous for his travels in
                         the Sahara, was sent by Bismarck in 1884 as imperial commissioner for West
@@ -421,27 +450,32 @@
                     </p>
                     <p>
                         Over the next fifteen years German forces pushed inland, fighting communities
-                        that resisted. In 1896 they defeated a Dagomba army at Adibo and burned Yendi,
-                        the capital of Dagbon. German officials built Lomé into the colonial capital,
-                        laid railways inland to Aného, Kpalimé and Atakpamé, and built a powerful
-                        radio station at Kamina to link Berlin with its colonies. Africans paid for
-                        this through head taxes and forced labour.
+                        that resisted. In December 1896 a small German force armed with breech-loading
+                        rifles met an army of several thousand Dagomba fighters at Adibo, south of
+                        Yendi. The Dagomba were defeated and Yendi, the capital of Dagbon, was burned.
+                        In Dagbon the battle is remembered as <i lang="dag">Adibo dali</i>, and its
+                        warriors as heroes. The Ya-Na, Dagbon's king, has called for the return of
+                        objects the Germans seized.
+                    </p>
+                    <p>
+                        German officials made Lomé the colonial capital, laid railways along the
+                        coast to Aného and inland to Kpalimé and Atakpamé, and built a powerful radio
+                        station at Kamina to link Germany with its colonies. Africans paid for this
+                        through head taxes and forced labour.
                     </p>
 
                     <h3>Next door to the Gold Coast</h3>
                     <p>
                         Togoland's western neighbour was the British Gold Coast. The two powers drew
-                        the boundary in a series of agreements, including an 1899 Anglo-German
-                        settlement that divided a "neutral zone" around Salaga. These lines cut
-                        straight through existing societies. Dagbon was split, with Yendi on the
-                        German side and western Dagbon, around Tamale, on the British side. In the
+                        the boundary in a series of agreements, including a convention of
+                        14 November 1899 that divided a "neutral zone" around Salaga. These lines cut
+                        straight through existing societies. Dagbon was split, with its king's seat at
+                        Yendi on the German side and western Dagbon, around Tamale, on the British
+                        side. In 1901 a British commissioner told the western Dagomba chiefs that, since
+                        the Ya-Na was now in German territory, he would act as their head chief. In the
                         south, the boundary ran through the Ewe homeland, separating towns, markets,
                         farmland, shrines and families that had always been connected.
                     </p>
-
-                    <figure class="pull pull--quote">
-                        <p>The border was drawn in Europe. The families it divided lived on both sides of it.</p>
-                    </figure>
 
                     <h3>The First World War, 1914</h3>
                     <p>
@@ -524,19 +558,21 @@
                     <h3>The Ewe unification movement</h3>
                     <p>
                         For the Ewe, the Anglo-French line was a wound. After the Second World War,
-                        Ewe leaders organised through the All-Ewe Conference and sent petitions to
-                        the new United Nations asking for the Ewe to be reunited under one
-                        administration. <strong>Sylvanus Olympio</strong>, later Togo's first
-                        president, presented the case to the UN Trusteeship Council in 1947. These
-                        petitions, now held in UN archives, are among the earliest examples of
-                        Africans using international institutions to challenge colonial boundaries.
+                        Ewe leaders organised through the All-Ewe Conference and, in 1947, petitioned
+                        the new United Nations to reunite the Ewe under one administration.
+                        <strong>Sylvanus Olympio</strong>, later Togo's first president, spoke for
+                        them as the first petitioner to appear in person before the UN Trusteeship
+                        Council. The Council accepted that unification was the wish of most Ewe, but
+                        Britain and France offered only joint consultative bodies. These petitions,
+                        now held in UN archives, are among the earliest examples of Africans using
+                        international institutions to challenge colonial boundaries.
                     </p>
                 </section>
 
                 <!-- ===================== E. Herero & Nama ===================== -->
                 <section class="chapter chapter--dark" id="herero-nama" aria-labelledby="herero-title">
                     <p class="chapter__num">05</p>
-                    <h2 id="herero-title">The Herero and Nama genocide, 1904–1908</h2>
+                    <h2 id="herero-title">The Herero and Nama genocide, <span class="nowrap">1904–1908</span></h2>
                     <p class="chapter__lede">
                         In German South-West Africa, now Namibia, a colonial war became what many
                         historians call the first genocide of the twentieth century.
@@ -545,9 +581,10 @@
                     <h3>Land, cattle and resistance</h3>
                     <p>
                         The <strong>Ovaherero</strong> were cattle-herding people of the central
-                        highlands; the <strong>Nama</strong> lived further south. Under German rule
-                        both lost land and cattle to settlers and traders, through debt, fraud and
-                        force, while Africans faced violence and a colonial justice system that
+                        highlands; the <strong>Nama</strong> lived further south. In 1897 an epidemic
+                        of rinderpest, a cattle disease, destroyed at least half of the Herero herds,
+                        and many leaders sold land to survive. Under German rule both peoples lost
+                        land and cattle to settlers and traders, through debt, fraud and force, while Africans faced violence and a colonial justice system that
                         rarely punished settlers. Plans for reserves and a railway threatened what
                         land was left.
                     </p>
@@ -559,6 +596,35 @@
                         Herero men, women and children into the waterless Omaheke desert, and
                         guarded the waterholes.
                     </p>
+
+                    <div class="photo-pair">
+                        <figure class="photo">
+                            <img src="assets/images/web/samuel-maharero-sm.webp"
+                                 srcset="assets/images/web/samuel-maharero-sm.webp 400w, assets/images/web/samuel-maharero.webp 640w"
+                                 sizes="(max-width: 46rem) 100vw, 18rem"
+                                 width="400" height="581" loading="lazy"
+                                 alt="Full-length photograph of Samuel Maharero standing in a military-style tunic with braid and a wide-brimmed hat, in front of a hedge of prickly-pear cactus">
+                            <figcaption>
+                                Samuel Maharero (1856–1923), Paramount Chief of the Ovaherero, who
+                                led the 1904 uprising and died in exile.
+                                <span class="credit">Photographer and date unknown.
+                                <a href="https://commons.wikimedia.org/wiki/File:SamuelMaharero.jpg" rel="noopener">Public domain, via Wikimedia Commons</a>.</span>
+                            </figcaption>
+                        </figure>
+                        <figure class="photo">
+                            <img src="assets/images/web/hendrik-witbooi-sm.webp"
+                                 srcset="assets/images/web/hendrik-witbooi-sm.webp 560w, assets/images/web/hendrik-witbooi.webp 960w"
+                                 sizes="(max-width: 46rem) 100vw, 26rem"
+                                 width="560" height="375" loading="lazy"
+                                 alt="Hendrik Witbooi, an older man in a jacket and pale wide-brimmed hat, standing between two young women wrapped in white cloth, before a rough stone wall">
+                            <figcaption>
+                                Hendrik Witbooi, leader of the Nama, with members of his family,
+                                between 1894 and 1904.
+                                <span class="credit">Photographer unknown; Museum Natur und Mensch, Freiburg.
+                                <a href="https://commons.wikimedia.org/wiki/File:Kaptein_Hendrik_Witbooi.jpg" rel="noopener">Public domain, via Wikimedia Commons</a>.</span>
+                            </figcaption>
+                        </figure>
+                    </div>
 
                     <figure class="pull pull--red">
                         <blockquote>
@@ -594,6 +660,17 @@
                         </p>
                     </div>
 
+                    <h3>How Namibians remember</h3>
+                    <p>
+                        Namibians did not wait for Germany to name what happened. When Samuel
+                        Maharero, who died in exile in 1923, was brought home for reburial at
+                        Okahandja that August, thousands of Herero gathered. The annual
+                        commemoration that grew from it, Herero Day (<i lang="hz">Otjiserandu</i>, or
+                        Red Flag Day), became a statement of resistance and unity. Hendrik Witbooi
+                        is honoured as a national hero, and his portrait appears on Namibia's
+                        banknotes.
+                    </p>
+
                     <h3>Recognition, and the argument over repair</h3>
                     <p>
                         For a century Germany avoided the word genocide; as recently as 2012 the
@@ -628,7 +705,7 @@
                 <!-- ===================== F. Maji Maji ===================== -->
                 <section class="chapter" id="maji-maji" aria-labelledby="maji-title">
                     <p class="chapter__num">06</p>
-                    <h2 id="maji-title">The Maji Maji war, 1905–1907</h2>
+                    <h2 id="maji-title">The Maji Maji war, <span class="nowrap">1905–1907</span></h2>
                     <p class="chapter__lede">
                         In southern German East Africa, now Tanzania, dozens of different peoples
                         united against colonial rule, bound together by a shared spiritual belief.
@@ -643,6 +720,20 @@
                         beaten if they refused, and received little or nothing for the harvest, while
                         their own food crops suffered.
                     </p>
+
+                    <figure class="photo photo--side">
+                        <img src="assets/images/web/songea-mbano-sm.webp"
+                             srcset="assets/images/web/songea-mbano-sm.webp 400w, assets/images/web/songea-mbano.webp 640w"
+                             sizes="(max-width: 46rem) 100vw, 17rem"
+                             width="400" height="532" loading="lazy"
+                             alt="Black-and-white portrait of Songea Mbano, an older man with a short grey beard, looking directly at the camera">
+                        <figcaption>
+                            Songea Mbano, the Ngoni leader executed by the Germans in 1906, in an
+                            archive photograph displayed at the Maji Maji Memorial Museum in Songea.
+                            <span class="credit">Photo of the display by Downluke,
+                            <a href="https://commons.wikimedia.org/wiki/File:Chief_Songea_Mbano.jpg" rel="noopener">CC BY-SA 4.0, via Wikimedia Commons</a>.</span>
+                        </figcaption>
+                    </figure>
 
                     <h3>Kinjikitile and the water</h3>
                     <p>
@@ -694,7 +785,10 @@
                         the 1960s, have seen it as a landmark of African resistance:
                         an alliance across ethnic lines, fifty years before independence. Julius
                         Nyerere's independence movement claimed it as a forerunner of Tanzanian
-                        nationalism. Germany has never formally recognised the killings as genocide,
+                        nationalism, and the Tanzanian playwright <strong>Ebrahim Hussein</strong>'s
+                        Swahili play <cite lang="sw">Kinjeketile</cite> (published 1969) became a
+                        set text in Tanzanian schools. The Maji Maji Memorial Museum in Songea keeps
+                        the memory of the war's leaders. Germany has never formally recognised the killings as genocide,
                         and has not agreed any compensation.
                     </p>
                 </section>
@@ -757,8 +851,8 @@
                     <p>
                         The Congo became a byword for colonial exploitation because it showed, in its
                         most naked form, the logic of rule for profit, and because the reform
-                        campaign made the world look. In 1960 the Congo won independence under
-                        <strong>Patrice Lumumba</strong>, a close ally of Kwame Nkrumah; you can see
+                        campaign made the world look. On 30 June 1960 the Congo won independence,
+                        with <strong>Patrice Lumumba</strong> as prime minister, a close ally of Kwame Nkrumah; you can see
                         them together in <a href="gallery.html">the gallery</a>.
                     </p>
                 </section>
@@ -777,9 +871,15 @@
                         The war changed everything. Gold Coast soldiers had fought for Britain in
                         Ethiopia and Burma; the new United Nations Charter spoke of
                         self-determination; and in 1945 Kwame Nkrumah helped organise the Fifth
-                        Pan-African Congress in Manchester. When he returned home in 1947, and
-                        founded the Convention People's Party (CPP) in 1949, he turned that energy
-                        into a mass movement. You can read his story on the
+                        Pan-African Congress in Manchester.
+                    </p>
+                    <p>
+                        On 28 February 1948, police fired on a
+                        peaceful march of ex-servicemen at the Christiansborg crossroads in Accra,
+                        killing Sergeant Cornelius Adjetey, Corporal Attipoe and Private Odartey
+                        Lamptey. The riots that followed shook British rule. Nkrumah, back home since
+                        1947, founded the Convention People's Party (CPP) in 1949 and turned that
+                        anger into a mass movement. You can read his story on the
                         <a href="index.html#life">main timeline</a>.
                     </p>
 
@@ -790,8 +890,10 @@
                         people voted in a UN-supervised plebiscite on a simple choice: union with an
                         independent Gold Coast, or separation from it and continued trusteeship,
                         pending a final decision. Nkrumah's CPP campaigned for union. The Togoland
-                        Congress, strong among the southern Ewe, campaigned against it, hoping to
-                        reunite with French Togoland.
+                        Congress, led by S. G. Antor and strong among the southern Ewe, campaigned
+                        against it, hoping to reunite with French Togoland. In the north, union
+                        also offered a way to bring together peoples, such as the Dagomba, whom the
+                        colonial border had split.
                     </p>
 
                     <div class="vote" role="group" aria-labelledby="vote-title">
@@ -816,8 +918,9 @@
                         The UN General Assembly accepted the result in Resolution 1044 (XI) on
                         13 December 1956, ending the trusteeship on the day of union. On
                         <time datetime="1957-03-06">6 March 1957</time> British Togoland became part
-                        of the new state of Ghana, the first colony in sub-Saharan Africa to win
-                        independence.
+                        of the new state of Ghana. Ghana is widely described as the first colony in
+                        sub-Saharan Africa to win independence; Sudan, which became independent in
+                        1956, is usually counted separately.
                     </p>
 
                     <figure class="feature-photo">
@@ -828,7 +931,8 @@
                              alt="The Independence Arch in Accra: a white stone arch topped by a black star, inscribed 'AD 1957' and 'Freedom and Justice', with Ghana flags on the gates">
                         <figcaption>
                             The Independence Arch on Black Star Square in Accra, which commemorates
-                            Ghana's independence. Photograph via Wikimedia Commons.
+                            Ghana's independence.
+                            <span class="credit">Photograph via Wikimedia Commons.</span>
                         </figcaption>
                     </figure>
 
@@ -841,6 +945,12 @@
                         independent, with Olympio as its first leader. The former German colony now
                         lay in two sovereign states, and the 1919 line became an international
                         border.
+                    </p>
+                    <p>
+                        That border strained relations between the two leaders. Nkrumah hoped Togo
+                        would join Ghana; Olympio, who wanted the Ewe united on Togo's terms, refused.
+                        By 1962 each government was sheltering the other's opponents. Pan-Africanism,
+                        in practice, had to reckon with colonial borders and national interests.
                     </p>
 
                     <figure class="pull pull--gold">
@@ -868,6 +978,15 @@
                     <p class="chapter__lede">
                         Colonial rule ended in most of Africa about sixty years ago. Its
                         consequences did not.
+                    </p>
+
+                    <p>
+                        The arguments are not only about the past. In Berlin's "African Quarter",
+                        streets named after colonisers have been renamed after Africans who resisted
+                        them: Nachtigalplatz, named for the man who claimed Togo, became
+                        Manga-Bell-Platz in 2022, honouring Rudolf and Emily Duala Manga Bell, and in
+                        2024 Petersallee became Maji-Maji-Allee and Anna-Mungunda-Allee, after the
+                        Maji Maji fighters and a Namibian anti-apartheid activist.
                     </p>
 
                     <div class="legacy-grid">
@@ -898,8 +1017,8 @@
                                 European museums hold hundreds of thousands of African objects, many
                                 taken in conquest. Germany transferred ownership of its Benin Bronzes
                                 to Nigeria in 2022 and has returned human remains to Namibia. In 2024,
-                                British museums lent royal Asante gold back to Kumasi's Manhyia Palace
-                                Museum. Many communities argue that loans are not enough, and that
+                                British museums lent royal Asante gold, taken in the wars of 1874 and
+                                1896, to Kumasi's Manhyia Palace Museum. Many communities argue that loans are not enough, and that
                                 ownership must return.
                             </p>
                         </div>
@@ -907,9 +1026,9 @@
                             <h3>Reparations and responsibility</h3>
                             <p>
                                 Germany has recognised genocide in Namibia and asked forgiveness in
-                                Tanzania, but rejects a legal duty to pay reparations. The African
-                                Union and Caribbean nations have made reparatory justice a major
-                                diplomatic agenda. How former colonial powers should take
+                                Tanzania, but rejects a legal duty to pay reparations. In November
+                                2023 Ghana and the African Union hosted the Accra Reparations
+                                Conference, and Caribbean nations have pressed similar claims. How former colonial powers should take
                                 responsibility remains a live political question.
                             </p>
                         </div>
@@ -929,16 +1048,13 @@
                             <p>
                                 Language, legal systems, trade routes, currency arrangements and
                                 patterns of migration still reflect colonial ties. Nkrumah warned
-                                of <em>neo-colonialism</em>, a word he made famous in his 1965 book,
+                                of <em>neo-colonialism</em>, a term he popularised in his 1965 book,
                                 meaning formal independence without real economic control. That
                                 argument still shapes debates about aid, debt and trade.
                             </p>
                         </div>
                     </div>
 
-                    <figure class="pull">
-                        <p>To understand modern Ghana, you have to understand colonialism. To understand Africa, you have to look far beyond it.</p>
-                    </figure>
                 </section>
             </article>
         </div>
@@ -946,7 +1062,7 @@
         <!-- ===================== Timeline ===================== -->
         <section class="section h-timeline-section" id="timeline" aria-labelledby="h-timeline-title">
             <div class="section__head">
-                <h2 id="h-timeline-title">Timeline, 1884–2021</h2>
+                <h2 id="h-timeline-title">Timeline, <span class="nowrap">1884–2021</span></h2>
                 <p class="lede">From the scramble for Africa to the recognition of genocide.</p>
                 <ul class="h-timeline-key" aria-label="Key">
                     <li><span class="dot dot--green"></span>Ghana and Togoland</li>
@@ -978,6 +1094,13 @@
                     </div>
                 </li>
                 <li class="timeline__item timeline__item--red">
+                    <time class="timeline__year" datetime="1896-12">1896</time>
+                    <div class="timeline__body">
+                        <h3>The Battle of Adibo</h3>
+                        <p>German forces defeat a Dagomba army south of Yendi and burn the capital of Dagbon. In 1899 Britain and Germany split Dagbon between them.</p>
+                    </div>
+                </li>
+                <li class="timeline__item timeline__item--red">
                     <time class="timeline__year timeline__year--range" datetime="1904">1904–08</time>
                     <div class="timeline__body">
                         <h3>Herero and Nama genocide</h3>
@@ -1003,6 +1126,13 @@
                     <div class="timeline__body">
                         <h3>Togoland's division formalised</h3>
                         <p>The Milner–Simon Declaration of 10 July divides Togoland between Britain and France; League of Nations mandates follow in 1922.</p>
+                    </div>
+                </li>
+                <li class="timeline__item timeline__item--red">
+                    <time class="timeline__year" datetime="1948-02-28">1948</time>
+                    <div class="timeline__body">
+                        <h3>The Christiansborg crossroads shooting</h3>
+                        <p>Police kill three ex-servicemen marching in Accra on 28 February. The riots that follow speed the end of colonial rule.</p>
                     </div>
                 </li>
                 <li class="timeline__item timeline__item--green">
@@ -1091,6 +1221,19 @@
                     </ul>
                 </div>
                 <div>
+                    <h3>African scholarship, institutions and memory</h3>
+                    <ul>
+                        <li>J. F. Ade Ajayi, "Colonialism: An Episode in African History", in L. H. Gann and P. Duignan (eds), <cite>Colonialism in Africa 1870–1960</cite>, vol. 1 (Cambridge University Press, 1969)</li>
+                        <li><a href="https://au.int/sites/default/files/decisions/43383-Declaration_-_CIDO_.pdf" rel="noopener">Accra Proclamation on Reparations (2023)</a>, African Union (PDF)</li>
+                        <li><a href="https://digitallibrary.un.org/record/3810956" rel="noopener">Petition from the All Ewe Conference, 9 August 1947</a>, UN Digital Library</li>
+                        <li><a href="https://repository.udsm.ac.tz/items/91a96d52-bd77-474b-bf34-2e787b8f7725" rel="noopener">German Colonialism, Memory and Ebrahim Hussein's <cite>Kinjeketile</cite></a>, University of Dar es Salaam repository</li>
+                        <li><a href="https://www.namibian.com.na/commemoration-of-samuel-maharero-takes-place-at-okahandja-this-weekend/" rel="noopener">Commemoration of Samuel Maharero at Okahandja</a>, <cite>The Namibian</cite></li>
+                        <li><a href="https://www.modernghana.com/news/117225/dagbonrecalling-history-the-battle-of-adibo-part.html" rel="noopener">Dagbon: recalling the history of the Battle of Adibo</a>, Modern Ghana</li>
+                        <li><a href="https://api.parliament.uk/historic-hansard/commons/1948/mar/01/gold-coast-rioting-accra" rel="noopener">Gold Coast: rioting in Accra</a>, Hansard, 1 March 1948</li>
+                        <li><a href="https://www.berlin.de/kunst-und-kultur-mitte/geschichte/artikel.1472222.php" rel="noopener">The new names of the Petersallee</a>, Berlin-Mitte district (German)</li>
+                    </ul>
+                </div>
+                <div>
                     <h3>Encyclopaedias and journalism</h3>
                     <ul>
                         <li><a href="https://www.britannica.com/event/Berlin-West-Africa-Conference" rel="noopener">Berlin West Africa Conference</a>, Encyclopaedia Britannica</li>
@@ -1107,15 +1250,25 @@
                         <li>David Olusoga and Casper W. Erichsen, <cite>The Kaiser's Holocaust</cite> (Faber, 2010)</li>
                         <li>Adam Hochschild, <cite>King Leopold's Ghost</cite> (Houghton Mifflin, 1998)</li>
                         <li>D. E. K. Amenumey, <cite>The Ewe Unification Movement: A Political History</cite> (Ghana Universities Press, 1989)</li>
+                        <li>Martin Staniland, <cite>The Lions of Dagbon: Political Change in Northern Ghana</cite> (Cambridge University Press, 1975)</li>
+                        <li>G. C. K. Gwassa and John Iliffe (eds), <cite>Records of the Maji Maji Rising</cite> (East African Publishing House, 1967)</li>
+                        <li>Ebrahim Hussein, <cite lang="sw">Kinjeketile</cite> (Oxford University Press, 1969; English translation 1970)</li>
                         <li>Kwame Nkrumah, <cite>Africa Must Unite</cite> (1963) and <cite>Neo-Colonialism: The Last Stage of Imperialism</cite> (1965)</li>
                     </ul>
                 </div>
             </div>
-            <p class="sources__note">
-                Maps on this page are simplified illustrations drawn for this site from
-                <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> public-domain data.
-                Historical boundaries are approximate.
-            </p>
+            <div class="sources__credits">
+                <h3>Image credits</h3>
+                <ul>
+                    <li>Berlin Conference, 1884: engraving by Adalbert von Rößler, <cite lang="de">Über Land und Meer</cite>, 1884. <a href="https://commons.wikimedia.org/wiki/File:Kongokonferenz.jpg" rel="noopener">Public domain</a>.</li>
+                    <li>Prempeh I in the Seychelles, c. 1900: postcard by Ohashi, Seychelles. <a href="https://commons.wikimedia.org/wiki/File:King_Prempeh_of_Ashanti_and_followers_(Political_Prisoners)_Mah%C3%A9,_Seychelles.jpeg" rel="noopener">Public domain</a>.</li>
+                    <li>Samuel Maharero: photographer unknown. <a href="https://commons.wikimedia.org/wiki/File:SamuelMaharero.jpg" rel="noopener">Public domain</a>.</li>
+                    <li>Hendrik Witbooi with family, 1894–1904: photographer unknown, Museum Natur und Mensch, Freiburg. <a href="https://commons.wikimedia.org/wiki/File:Kaptein_Hendrik_Witbooi.jpg" rel="noopener">Public domain</a>.</li>
+                    <li>Songea Mbano, Maji Maji Memorial Museum display: photo by Downluke, <a href="https://commons.wikimedia.org/wiki/File:Chief_Songea_Mbano.jpg" rel="noopener">CC BY-SA 4.0</a>.</li>
+                    <li>Independence Arch, Accra: via Wikimedia Commons, from this site's gallery.</li>
+                    <li>Maps: drawn for this site from <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> public-domain data. Historical boundaries are approximate.</li>
+                </ul>
+            </div>
         </section>
     </main>
 
@@ -1127,15 +1280,14 @@
                     <li><a href="https://www.britannica.com/biography/Kwame-Nkrumah" rel="noopener">Kwame Nkrumah on Britannica</a></li>
                     <li><a href="https://en.wikipedia.org/wiki/Kwame_Nkrumah" rel="noopener">Kwame Nkrumah on Wikipedia</a></li>
                     <li><a href="https://youtu.be/TMY0iTcspNA" rel="noopener">Documentary on YouTube</a></li>
-                    <li><a href="before-independence.html#sources">Sources for "Before Independence"</a></li>
+                    <li><a href="before-independence.html">Before Independence: colonial history, 1884–1960</a></li>
                 </ul>
             </div>
             <div>
                 <h2>About this site</h2>
                 <p>
-                    An educational project about the life of Dr Kwame Nkrumah and the history that
-                    shaped modern Ghana. Portrait artwork via USC Annenberg; photographs via
-                    Wikimedia Commons.
+                    An educational project about the life of Dr Kwame Nkrumah. Portrait artwork via
+                    USC Annenberg; photographs via Wikimedia Commons.
                 </p>
                 <small>&copy; 2023 Michael Takyi</small>
             </div>

@@ -52,7 +52,7 @@ const r = (s) => s.replace(/(\d+)\.\d+/g, "$1");
     out += label(-1.5, 7.5, -40, 60, ["Gold Coast", "British"], "middle");
     out += label(12.5, 5.5, 60, -40, ["Kamerun", "1884–1916"], "start");
     out += label(17.5, -22, -70, 40, ["German South-", "West Africa", "1884–1915"], "end");
-    out += label(35, -6, 18, 70, ["German East", "Africa", "1885–1919"], "start");
+    out += label(35, -6, 18, 70, ["German East", "Africa", "1885–1918"], "start");
     out += `</svg>\n`;
     writeFileSync(new URL("./map-africa.svg", import.meta.url), out);
 }

@@ -785,3 +785,1252 @@ a:hover {
         animation: none !important;
     }
 }
+
+/* ==========================================================================
+   History page: "Before Independence" (before-independence.html)
+   Reuses the flag palette, type and timeline above. Everything here is
+   scoped to classes that only that page uses.
+   ========================================================================== */
+
+/* ---------- Hero ---------- */
+
+.h-hero {
+    position: relative;
+    background: var(--black);
+    color: var(--on-green);
+    overflow: hidden;
+}
+
+/* A faint black star behind the title */
+.h-hero::before {
+    content: "";
+    position: absolute;
+    right: -6rem;
+    top: -4rem;
+    width: 34rem;
+    height: 34rem;
+    background: var(--green);
+    opacity: 0.22;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+}
+
+.h-hero__inner {
+    position: relative;
+    max-width: var(--page);
+    margin: 0 auto;
+    padding: clamp(3.5rem, 9vw, 7rem) var(--gutter) clamp(2.5rem, 6vw, 4rem);
+}
+
+.h-hero__kicker {
+    margin: 0 0 1rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-stretch: 125%;
+    font-size: 0.95rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+
+.h-hero h1 {
+    max-width: 16ch;
+    color: var(--on-green);
+    font-weight: 800;
+    font-stretch: 112%;
+    font-size: clamp(2.5rem, 6.4vw, 5.4rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+}
+
+.h-hero h1 span {
+    color: var(--gold);
+}
+
+.h-hero__dates {
+    margin: 1.1rem 0 1.5rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 125%;
+    font-size: clamp(1.5rem, 3vw, 2.3rem);
+    color: var(--red);
+    font-variant-numeric: tabular-nums;
+    filter: brightness(1.35);
+}
+
+.h-hero__intro {
+    max-width: 44ch;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: rgb(255 255 255 / 0.88);
+}
+
+.button--light {
+    color: var(--on-green);
+}
+
+/* The flag-striped band of eras along the foot of the hero */
+.h-hero__era {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    border-top: var(--band) solid transparent;
+    border-image: linear-gradient(90deg, var(--red) 0 33.3%, var(--gold) 33.3% 66.6%, var(--green) 66.6%) 1;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.h-hero__era span {
+    flex: 1 1 8rem;
+    padding: 0.85rem 1rem;
+    border-right: 1px solid rgb(255 255 255 / 0.12);
+    color: rgb(255 255 255 / 0.75);
+    text-align: center;
+}
+
+/* ---------- Two-column layout with sticky contents ---------- */
+
+.h-layout {
+    max-width: var(--page);
+    margin: 0 auto;
+    padding: clamp(2.5rem, 6vw, 4.5rem) var(--gutter) 0;
+    display: grid;
+    grid-template-columns: 14rem minmax(0, 1fr);
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+}
+
+.h-toc {
+    position: sticky;
+    top: 6rem;
+    font-family: var(--font-display);
+}
+
+.h-toc__title {
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+}
+
+.h-toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: toc;
+    border-left: 2px solid rgb(0 0 0 / 0.1);
+}
+
+.h-toc li {
+    counter-increment: toc;
+}
+
+.h-toc a {
+    display: block;
+    margin-left: -2px;
+    padding: 0.4rem 0 0.4rem 0.9rem;
+    border-left: 2px solid transparent;
+    font-size: 0.95rem;
+    font-weight: 500;
+    line-height: 1.3;
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.h-toc li:nth-child(-n + 9) a::before {
+    content: counter(toc, decimal-leading-zero) " ";
+    font-weight: 700;
+    color: var(--green);
+    font-variant-numeric: tabular-nums;
+}
+
+.h-toc a:hover {
+    color: var(--black);
+    border-left-color: var(--gold);
+}
+
+.h-toc a[aria-current="true"] {
+    color: var(--black);
+    font-weight: 700;
+    border-left-color: var(--red);
+}
+
+.h-article {
+    min-width: 0;
+    max-width: 46rem;
+}
+
+/* ---------- Reading key and claim labels ---------- */
+
+.h-key {
+    margin-bottom: clamp(3rem, 7vw, 5rem);
+    padding: 1.5rem 1.75rem;
+    background: #f6f4ec;
+    border-left: 6px solid var(--gold);
+}
+
+.h-key h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+}
+
+.h-key__list {
+    margin: 0 0 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.h-key__list li {
+    margin-bottom: 0.6rem;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.h-key__list .claim {
+    margin-right: 0.4rem;
+}
+
+.h-key__warn {
+    margin: 0;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.claim {
+    display: inline-block;
+    padding: 0.15rem 0.55rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    line-height: 1.6;
+    vertical-align: 0.1em;
+    white-space: nowrap;
+}
+
+.claim--fact {
+    background: var(--green);
+    color: var(--on-green);
+}
+
+.claim--estimate {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.claim--debate {
+    background: var(--paper);
+    color: var(--red);
+    box-shadow: inset 0 0 0 2px var(--red);
+}
+
+.claim-line {
+    margin-bottom: 0.4rem;
+}
+
+/* ---------- Chapters ---------- */
+
+.chapter {
+    position: relative;
+    padding-bottom: clamp(3.5rem, 8vw, 5.5rem);
+    margin-bottom: clamp(3.5rem, 8vw, 5.5rem);
+    border-bottom: 1px solid rgb(0 0 0 / 0.1);
+}
+
+.chapter__num {
+    margin: 0 0 0.3rem;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 125%;
+    font-size: 1rem;
+    letter-spacing: 0.08em;
+    color: var(--red);
+}
+
+.chapter h2 {
+    font-weight: 800;
+    font-stretch: 112%;
+    font-size: clamp(1.9rem, 4vw, 2.8rem);
+    letter-spacing: -0.015em;
+    margin-bottom: 1rem;
+}
+
+.chapter h3 {
+    font-weight: 700;
+    font-size: 1.4rem;
+    margin: 2.25rem 0 0.75rem;
+}
+
+.chapter h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+    margin: 0 0 0.5rem;
+    color: var(--black);
+}
+
+.chapter__lede {
+    font-size: 1.3rem;
+    line-height: 1.55;
+    color: var(--text);
+    border-left: 4px solid var(--green);
+    padding-left: 1.1rem;
+    margin-bottom: 1.75rem;
+}
+
+.small {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* Togoland and the road to 1957 carry a green band at the side */
+.chapter--feature::before {
+    content: "";
+    position: absolute;
+    left: calc(-1 * clamp(1rem, 2.5vw, 2.25rem));
+    top: 0;
+    bottom: clamp(3.5rem, 8vw, 5.5rem);
+    width: 6px;
+    background: linear-gradient(var(--red) 0 33.3%, var(--gold) 33.3% 66.6%, var(--green) 66.6%);
+}
+
+/* The genocide chapter is set in a sober dark panel */
+.chapter--dark {
+    padding: clamp(2rem, 5vw, 3.5rem);
+    background: #141414;
+    color: #e9e9e9;
+    border-bottom: 0;
+    border-top: var(--band) solid var(--red);
+}
+
+.chapter--dark h2,
+.chapter--dark h3 {
+    color: var(--paper);
+}
+
+.chapter--dark .chapter__lede {
+    color: var(--paper);
+    border-left-color: var(--red);
+}
+
+.chapter--dark .chapter__num {
+    color: #ff6b7a;
+}
+
+.chapter--dark .evidence {
+    background: rgb(255 255 255 / 0.06);
+    border-color: rgb(255 255 255 / 0.25);
+}
+
+.chapter--dark .pull--quote {
+    border-color: var(--gold);
+}
+
+.chapter--dark .pull--quote p,
+.chapter--dark .pull--red p {
+    color: var(--paper);
+}
+
+.chapter--dark figcaption,
+.chapter--dark .pull figcaption {
+    color: #c7c7c7;
+}
+
+/* ---------- Peoples grid ---------- */
+
+.peoples {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.25rem 0 2rem;
+}
+
+.people {
+    padding: 1.25rem 1.35rem;
+    background: var(--paper);
+    border: 1px solid rgb(0 0 0 / 0.12);
+    border-top: 5px solid var(--green);
+}
+
+.people:nth-child(2) {
+    border-top-color: var(--gold);
+}
+
+.people:nth-child(3) {
+    border-top-color: var(--red);
+}
+
+.people:nth-child(4) {
+    border-top-color: var(--black);
+}
+
+.people p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ---------- Pull quotes and statements ---------- */
+
+.pull {
+    margin: 2.5rem 0;
+    padding: 0.25rem 0 0.25rem 1.5rem;
+    border-left: 6px solid var(--gold);
+}
+
+.pull blockquote {
+    margin: 0;
+}
+
+.pull p {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.4rem, 2.8vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    color: var(--black);
+}
+
+.pull figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.pull--quote {
+    border-left-color: var(--green);
+}
+
+.pull--red {
+    border-left-color: var(--red);
+}
+
+.pull--gold {
+    padding: 2rem 2rem 2rem 2.25rem;
+    background: var(--gold);
+    border-left: 0;
+}
+
+.pull--gold figcaption {
+    color: var(--black);
+}
+
+.pull--tight {
+    margin: 0;
+    align-self: center;
+}
+
+/* ---------- Split layouts, stat cards, tags ---------- */
+
+.split {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 1.75rem;
+    align-items: start;
+    margin: 1.5rem 0;
+}
+
+.split--even {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.split h3 {
+    margin-top: 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 0 0 0.75rem;
+    padding: 0;
+    list-style: none;
+}
+
+.tags li {
+    padding: 0.25rem 0.65rem;
+    border: 1px solid rgb(0 0 0 / 0.2);
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.tags li:first-child {
+    background: var(--black);
+    color: var(--paper);
+    border-color: var(--black);
+}
+
+.stat-card {
+    padding: 1.5rem;
+    background: var(--black);
+    color: var(--paper);
+}
+
+.stat-card__num {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 125%;
+    font-size: 5rem;
+    line-height: 1;
+    color: var(--gold);
+}
+
+.stat-card__label {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.15rem;
+}
+
+.stat-card p:last-child {
+    margin: 0;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    color: rgb(255 255 255 / 0.85);
+}
+
+/* ---------- Principles of the General Act ---------- */
+
+.principles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.5rem;
+    counter-reset: principle;
+}
+
+.principles div {
+    padding: 1.1rem 1.25rem;
+    background: #f6f4ec;
+    counter-increment: principle;
+}
+
+.principles dt {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--black);
+    margin-bottom: 0.35rem;
+}
+
+.principles dt::before {
+    content: counter(principle) ". ";
+    color: var(--green);
+}
+
+.principles dd {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.55;
+}
+
+/* ---------- Myth box ---------- */
+
+.myth {
+    margin: 2rem 0;
+    padding: 1.5rem 1.75rem;
+    border: 2px solid var(--black);
+    box-shadow: 8px 8px 0 var(--gold);
+}
+
+.myth__label {
+    margin-bottom: 0.25rem;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--red);
+}
+
+.myth__claim {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.4rem;
+    text-decoration: line-through;
+    text-decoration-color: var(--red);
+    text-decoration-thickness: 3px;
+    margin-bottom: 0.75rem;
+}
+
+.myth p:last-child {
+    margin: 0;
+}
+
+/* ---------- Evidence boxes ---------- */
+
+.evidence {
+    margin: 2rem 0;
+    padding: 1.4rem 1.6rem;
+    background: #fbfaf5;
+    border: 1px dashed rgb(0 0 0 / 0.3);
+}
+
+.evidence h3 {
+    margin-top: 0;
+}
+
+.evidence p:last-child,
+.evidence ul {
+    margin-bottom: 0;
+}
+
+.evidence ul {
+    padding-left: 1.2rem;
+}
+
+.evidence li {
+    margin-bottom: 0.5rem;
+}
+
+/* ---------- Maps ---------- */
+
+.map-figure {
+    margin: 2rem 0;
+}
+
+.map-figure figcaption {
+    margin-top: 0.75rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+.map {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 44rem;
+    font-family: var(--font-display);
+}
+
+.map__sea {
+    fill: #eef3f1;
+}
+
+.map__country,
+.map__land path {
+    fill: #dedbd0;
+    stroke: var(--paper);
+    stroke-width: 0.8;
+}
+
+.map__land .map__goldcoast {
+    fill: #dedbd0;
+    stroke: var(--green);
+    stroke-width: 2;
+}
+
+.map__land .map__german {
+    fill: var(--black);
+    stroke: var(--paper);
+}
+
+.map__label line {
+    stroke: var(--black);
+    stroke-width: 1;
+}
+
+.map__label circle {
+    fill: var(--gold);
+    stroke: var(--black);
+    stroke-width: 1;
+}
+
+.map__label text,
+.map__place text,
+.map__area {
+    font-size: 14px;
+    font-weight: 700;
+    fill: var(--black);
+    paint-order: stroke;
+    stroke: var(--paper);
+    stroke-width: 4px;
+    stroke-linejoin: round;
+}
+
+.map__label .map__sub {
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.map__land .map__goldcoast-fill {
+    fill: #cfe3d8;
+}
+
+.map__land .map__frtogo {
+    fill: #e9d48a;
+}
+
+.map__brtogo {
+    fill: var(--red);
+    opacity: 0.55;
+}
+
+.map__ewe {
+    fill: url(#ewe-hatch);
+    stroke: var(--black);
+    stroke-width: 1.5;
+    stroke-dasharray: 5 4;
+}
+
+#ewe-hatch line {
+    stroke: var(--black);
+    stroke-width: 1.6;
+}
+
+.map__border {
+    fill: none;
+    stroke: var(--paper);
+    stroke-width: 2;
+}
+
+.map__place circle {
+    fill: var(--black);
+    stroke: var(--paper);
+    stroke-width: 1.5;
+}
+
+.map__place text {
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.map__area {
+    font-size: 13px;
+    letter-spacing: 0.04em;
+}
+
+.map__area--red {
+    fill: #a00d1e;
+}
+
+.map__area--sea {
+    font-style: italic;
+    font-weight: 500;
+    fill: #557;
+}
+
+.legend-row {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.legend {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin: 0 1.1rem 0.4rem 0;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--text);
+}
+
+.legend__swatch {
+    display: inline-block;
+    width: 1.1rem;
+    height: 0.8rem;
+}
+
+.legend__swatch--br {
+    background: var(--red);
+    opacity: 0.55;
+}
+
+.legend__swatch--fr {
+    background: #e9d48a;
+}
+
+.legend__swatch--ewe {
+    background: repeating-linear-gradient(45deg, var(--black) 0 1.5px, transparent 1.5px 5px);
+    outline: 1.5px dashed var(--black);
+}
+
+/* ---------- Colony cards ---------- */
+
+.colonies {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.colony {
+    padding: 1.25rem 1.35rem;
+    border: 1px solid rgb(0 0 0 / 0.12);
+    border-left: 5px solid var(--black);
+}
+
+.colony h3 {
+    margin: 0 0 0.2rem;
+    font-size: 1.2rem;
+}
+
+.colony__meta {
+    margin-bottom: 0.6rem;
+    font-family: var(--font-display);
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--green);
+}
+
+.colony p:last-child {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ---------- British vs French Togoland ---------- */
+
+.compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0;
+    margin: 2rem 0;
+    border: 2px solid var(--black);
+}
+
+.compare__col {
+    padding: 1.25rem 1.5rem;
+}
+
+.compare__col--br {
+    border-top: 8px solid var(--red);
+}
+
+.compare__col--fr {
+    border-top: 8px solid #e9d48a;
+    border-left: 2px solid var(--black);
+}
+
+.compare ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    font-size: 1rem;
+}
+
+.compare li {
+    margin-bottom: 0.35rem;
+}
+
+/* ---------- Plebiscite result ---------- */
+
+.vote {
+    margin: 2rem 0;
+    padding: 1.5rem 1.75rem;
+    background: #f6f4ec;
+}
+
+.vote__title {
+    margin-top: 0 !important;
+}
+
+.vote__bar {
+    display: flex;
+    height: 3rem;
+    margin: 1rem 0;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.15rem;
+}
+
+.vote__bar span {
+    display: flex;
+    align-items: center;
+    padding: 0 0.9rem;
+    flex: 0 0 var(--share);
+}
+
+.vote__yes {
+    background: var(--green);
+    color: var(--on-green);
+}
+
+.vote__no {
+    background: var(--red);
+    color: var(--on-green);
+    justify-content: flex-end;
+}
+
+.js .vote__bar span {
+    flex-basis: 0;
+    transition: flex-basis 1.2s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.js .vote.is-visible .vote__bar span {
+    flex-basis: var(--share);
+}
+
+.vote__figures {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 0 0 1rem;
+}
+
+.vote__figures dt {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+.vote__figures dd {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-stretch: 118%;
+    font-size: 1.8rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.vote__figures div:first-child dd {
+    color: var(--green);
+}
+
+.vote__figures div:last-child dd {
+    color: var(--red);
+}
+
+.vote .small {
+    margin: 0;
+}
+
+/* ---------- Photo ---------- */
+
+.feature-photo {
+    margin: 2rem 0;
+}
+
+.feature-photo figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+}
+
+/* ---------- Legacy grid ---------- */
+
+.legacy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.75rem 2rem;
+    margin-top: 1.5rem;
+}
+
+.legacy-item {
+    padding-top: 1rem;
+    border-top: 4px solid var(--green);
+}
+
+.legacy-item:nth-child(3n + 2) {
+    border-top-color: var(--gold);
+}
+
+.legacy-item:nth-child(3n) {
+    border-top-color: var(--red);
+}
+
+.legacy-item h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+}
+
+.legacy-item p {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* ---------- History timeline ---------- */
+
+.h-timeline-section {
+    border-top: 1px solid rgb(0 0 0 / 0.1);
+}
+
+.h-timeline-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.dot {
+    display: inline-block;
+    width: 0.8rem;
+    height: 0.8rem;
+    margin-right: 0.45rem;
+    border-radius: 50%;
+    vertical-align: -0.05em;
+}
+
+.dot--green { background: var(--green); }
+.dot--gold { background: var(--gold); box-shadow: inset 0 0 0 1px rgb(0 0 0 / 0.35); }
+.dot--red { background: var(--red); }
+
+.timeline--history .timeline__item {
+    grid-template-columns: minmax(8rem, 15rem) minmax(0, var(--measure));
+}
+
+.timeline--history .timeline__year--range {
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.timeline--history .timeline__item--gold .timeline__year {
+    color: #8a6d00;
+}
+
+.timeline--history .timeline__item--red .timeline__year {
+    color: var(--red);
+}
+
+.timeline--history .timeline__body {
+    padding-left: 1rem;
+    border-left: 4px solid var(--green);
+}
+
+.timeline--history .timeline__item--gold .timeline__body {
+    border-left-color: var(--gold);
+}
+
+.timeline--history .timeline__item--red .timeline__body {
+    border-left-color: var(--red);
+}
+
+.timeline--history .timeline__item--star .timeline__body {
+    padding: 1rem 1.25rem;
+    background: var(--gold);
+    border-left-color: var(--black);
+}
+
+.timeline--history .timeline__item:not(:last-child)::before {
+    display: none;
+}
+
+/* ---------- Continue band ---------- */
+
+.h-continue {
+    background: var(--gold);
+    color: var(--black);
+}
+
+.h-continue__inner {
+    max-width: var(--page);
+    margin: 0 auto;
+    padding: clamp(3rem, 7vw, 5rem) var(--gutter);
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: clamp(1.5rem, 4vw, 3rem);
+    align-items: center;
+}
+
+.h-continue__star {
+    font-size: clamp(4rem, 10vw, 7rem);
+}
+
+.h-continue h2 {
+    font-weight: 800;
+    font-stretch: 112%;
+    font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+    margin-bottom: 0.5rem;
+}
+
+.button--dark {
+    background: var(--black);
+    border-color: var(--black);
+    color: var(--paper);
+}
+
+.button--dark:hover {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--paper);
+}
+
+.button--dark-outline {
+    border-color: var(--black);
+    color: var(--black);
+}
+
+.button--dark-outline:hover {
+    background: var(--black);
+    color: var(--paper);
+}
+
+/* ---------- Sources ---------- */
+
+.sources__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 2.5rem;
+}
+
+.sources h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin: 0 0 0.75rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 3px solid var(--gold);
+}
+
+.sources h3 + ul + h3,
+.sources ul + h3 {
+    margin-top: 1.75rem;
+}
+
+.sources ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.sources li {
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.sources__note {
+    max-width: var(--measure);
+    margin-top: 2.5rem;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+}
+
+/* ---------- Reveal on scroll (only when JS is running) ---------- */
+
+.js .reveal {
+    opacity: 0;
+    transform: translateY(1.5rem);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.js .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* ---------- History page: responsive ---------- */
+
+@media (max-width: 64rem) {
+    .sources__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 60rem) {
+    .h-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .h-toc {
+        position: static;
+        padding: 1.25rem 1.5rem;
+        background: #f6f4ec;
+    }
+
+    .h-toc ol {
+        columns: 2 12rem;
+        column-gap: 2rem;
+        border-left: 0;
+    }
+
+    .h-toc a {
+        margin-left: 0;
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .h-article {
+        max-width: none;
+    }
+
+    .chapter--feature::before {
+        display: none;
+    }
+}
+
+@media (max-width: 46rem) {
+    .h-hero__era span {
+        flex-basis: 33%;
+        font-size: 0.8rem;
+        padding: 0.6rem 0.4rem;
+    }
+
+    .peoples,
+    .colonies,
+    .principles,
+    .split,
+    .split--even,
+    .legacy-grid,
+    .compare,
+    .vote__figures,
+    .sources__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .compare__col--fr {
+        border-left: 0;
+        border-top-width: 8px;
+    }
+
+    .chapter--dark {
+        margin-left: calc(-1 * var(--gutter));
+        margin-right: calc(-1 * var(--gutter));
+        padding-left: var(--gutter);
+        padding-right: var(--gutter);
+    }
+
+    .timeline--history .timeline__item {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline--history .timeline__year {
+        margin-bottom: 0.5rem;
+    }
+
+    .h-continue__inner {
+        grid-template-columns: 1fr;
+    }
+
+    .pull--gold {
+        padding: 1.5rem;
+    }
+
+    /* The maps scale down, so their labels scale up */
+    .map__label text,
+    .map__area {
+        font-size: 19px;
+    }
+
+    .map__label .map__sub {
+        font-size: 16px;
+    }
+
+    .map__place text {
+        font-size: 18px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .js .reveal {
+        opacity: 1;
+        transform: none;
+    }
+
+    .js .vote__bar span {
+        flex-basis: var(--share);
+    }
+}

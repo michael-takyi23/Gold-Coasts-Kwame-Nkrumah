@@ -51,6 +51,16 @@ The site was redesigned in 2026. The palette, type and layout now come from the 
 4. **Footer**
    - Sources for further reading and watching, and credits.
 
+### Before Independence page (`before-independence.html`)
+
+A long-form history page that places Nkrumah's life in its wider context: **Before Independence: Africa, Colonialism & the Making of Modern Ghana (1884–1960)**. It is linked as **Before 1957** in the main navigation, from the home page's Legacy section, and from every footer.
+
+- **Nine chapters:** Africa before partition (Akan states, Dagbon, Mamprugu, Gonja, the Ewe); the Berlin Conference and General Act; Germany's four African colonies; German Togoland and its link to Ghana; the Herero and Nama genocide; the Maji Maji war; Leopold's Congo; the 1956 British Togoland plebiscite and the road to 1957; and legacy and responsibility.
+- **Evidence labels.** Claims are marked as *Established fact*, *Estimate* or *Interpretation*. Death tolls are given as ranges, with who made them.
+- **Two maps**, drawn as inline SVG from public-domain Natural Earth data: Germany's African colonies, and the division of Togoland with the Ewe homeland. Historical boundaries are approximate and labelled as such. To rebuild them, see `tools/maps.mjs`.
+- **A colour-coded timeline** from 1884 to 2021, a sticky "On this page" contents list that marks the chapter being read, and a references section of more than 30 linked sources (bpb, the Federal Foreign Office, UN archives, UNESCO and others) plus books.
+- **Design.** It reuses the site's flag palette, type, buttons and timeline. Its styles sit in a separate block at the end of `assets/css/style.css`, and its small script is in `assets/js/site.js`. Without JavaScript, all content is still shown; with reduced motion, the reveal animations are off.
+
 ### Accessibility and performance
 
 - A skip link, visible keyboard focus, real headings and landmarks, and `aria-current` on the active page.

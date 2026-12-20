@@ -1,5 +1,6 @@
-// Mobile menu and gallery lightbox. The site works without JavaScript:
-// the menu stays open and gallery images link to the full-size file.
+// Mobile menu, gallery lightbox and history-page effects. The site works without
+// JavaScript: the menu stays open, gallery images link to the full-size file and
+// history content is simply shown.
 document.documentElement.classList.add("js");
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -24,6 +25,57 @@ document.addEventListener("DOMContentLoaded", () => {
                 toggle.focus();
             }
         });
+    }
+
+    // ----- History page: reveal on scroll and current chapter in contents -----
+    if (document.body.classList.contains("history-page") && "IntersectionObserver" in window) {
+        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        if (!reduceMotion) {
+            const targets = document.querySelectorAll(
+                ".people, .colony, .map-figure, .pull, .evidence, .myth, .compare, .legacy-item, .timeline--history .timeline__item"
+            );
+            const revealer = new IntersectionObserver((entries) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("is-visible");
+                        revealer.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: "0px 0px -8% 0px" });
+            targets.forEach((el) => {
+                el.classList.add("reveal");
+                revealer.observe(el);
+            });
+        }
+
+        // The plebiscite bar grows to its share when it scrolls into view
+        const vote = document.querySelector(".vote");
+        if (vote) {
+            const voteObserver = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    vote.classList.add("is-visible");
+                    voteObserver.disconnect();
+                }
+            }, { threshold: 0.4 });
+            voteObserver.observe(vote);
+        }
+
+        // Mark the chapter being read in the "On this page" list
+        const tocLinks = Array.from(document.querySelectorAll(".h-toc a"));
+        const byId = new Map(tocLinks.map((a) => [a.getAttribute("href").slice(1), a]));
+        const sections = tocLinks
+            .map((a) => document.getElementById(a.getAttribute("href").slice(1)))
+            .filter(Boolean);
+        const spy = new IntersectionObserver((entries) => {
+            entries.forEach((entry) => {
+                if (!entry.isIntersecting) return;
+                tocLinks.forEach((a) => a.removeAttribute("aria-current"));
+                const link = byId.get(entry.target.id);
+                if (link) link.setAttribute("aria-current", "true");
+            });
+        }, { rootMargin: "-30% 0px -60% 0px" });
+        sections.forEach((s) => spy.observe(s));
     }
 
     // ----- Gallery lightbox -----
